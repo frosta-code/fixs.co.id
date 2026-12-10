@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /crew-site
+Disallow: /crew-site/

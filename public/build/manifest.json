@@ -1,0 +1,26 @@
+{
+  "resources/css/app.css": {
+    "file": "assets/app-C7uIyC5y.css",
+    "src": "resources/css/app.css",
+    "isEntry": true,
+    "name": "app",
+    "names": [
+      "app.css"
+    ]
+  },
+  "resources/css/crew.css": {
+    "file": "assets/crew-C-axBr4X.css",
+    "src": "resources/css/crew.css",
+    "isEntry": true,
+    "name": "crew",
+    "names": [
+      "crew.css"
+    ]
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-BRb90cA6.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  }
+}

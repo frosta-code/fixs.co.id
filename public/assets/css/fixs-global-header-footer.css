@@ -1,0 +1,897 @@
+/* ==========================================================================
+   FIXS GLOBAL HEADER & FOOTER UNIFIED STYLESHEET
+   Applies pixel-perfect, standardized styling across ALL pages (Home & Subpages)
+   PT. Frosta Inti Kreasi (fixs.co.id)
+   ========================================================================== */
+
+/* ==========================================================================
+   1. GLOBAL ICON & SVG SCALING RESETS
+   ========================================================================== */
+svg.e-font-icon-svg,
+.e-font-icon-svg {
+    display: inline-block !important;
+    width: 1em !important;
+    height: 1em !important;
+    fill: currentColor !important;
+    vertical-align: middle !important;
+    box-sizing: content-box !important;
+}
+
+/* Icon List default items & icons */
+.elementor-icon-list-items {
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.elementor-icon-list-item {
+    display: inline-flex !important;
+    align-items: center !important;
+    line-height: 1.4 !important;
+}
+
+.elementor-icon-list-icon {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    line-height: 1 !important;
+    flex-shrink: 0 !important;
+}
+
+.elementor-icon-list-icon svg {
+    width: var(--e-icon-list-icon-size, 14px) !important;
+    height: var(--e-icon-list-icon-size, 14px) !important;
+    max-width: var(--e-icon-list-icon-size, 14px) !important;
+    max-height: var(--e-icon-list-icon-size, 14px) !important;
+    vertical-align: middle !important;
+}
+
+.elementor-icon-list-icon i {
+    font-size: var(--e-icon-list-icon-size, 14px) !important;
+    line-height: 1 !important;
+}
+
+/* Breadcrumb Chevron Icons on Subpages */
+.elementor-icon-list-item .elementor-icon-list-icon svg.e-fas-chevron-right {
+    width: 10px !important;
+    height: 10px !important;
+    max-width: 10px !important;
+    max-height: 10px !important;
+    fill: #FF9000 !important;
+    margin: 0 6px !important;
+    vertical-align: middle !important;
+}
+
+/* ==========================================================================
+   2. HEADER (ELEMENTOR-101) STANDARDIZATION
+   ========================================================================== */
+.elementor-101 {
+    position: relative !important;
+    z-index: 999 !important;
+    width: 100% !important;
+}
+
+.elementor-101 .elementor-element.elementor-element-1f2472af {
+    margin-top: 0px !important;
+    margin-bottom: -248px !important;
+    z-index: 98 !important;
+    position: relative !important;
+}
+
+/* --- Top Bar Section (ID 48f54a60) --- */
+.elementor-101 .elementor-element.elementor-element-48f54a60 {
+    border-style: solid !important;
+    border-width: 0px 0px 1px 0px !important;
+    border-color: rgba(255, 255, 255, 0.12) !important;
+    padding: 18px 0px !important;
+    position: relative !important;
+}
+
+.elementor-101 .elementor-element.elementor-element-48f54a60 > .elementor-container {
+    max-width: 1190px !important;
+    margin: 0 auto !important;
+    padding: 0 20px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    box-sizing: border-box !important;
+}
+
+/* Top Bar Left Column: Location & Phone (529f810c / 3ca2c5ff) */
+.elementor-101 .elementor-element.elementor-element-529f810c {
+    width: 60% !important;
+    display: flex !important;
+    align-items: center !important;
+}
+
+.elementor-101 .elementor-element.elementor-element-3ca2c5ff ul.elementor-icon-list-items {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 28px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.elementor-101 .elementor-element.elementor-element-3ca2c5ff .elementor-icon-list-item {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+}
+
+.elementor-101 .elementor-element.elementor-element-3ca2c5ff .elementor-icon-list-icon {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 14px !important;
+    height: 14px !important;
+}
+
+.elementor-101 .elementor-element.elementor-element-3ca2c5ff .elementor-icon-list-icon svg {
+    width: 14px !important;
+    height: 14px !important;
+    max-width: 14px !important;
+    fill: #FF9000 !important;
+    transition: fill 0.3s ease !important;
+}
+
+.elementor-101 .elementor-element.elementor-element-3ca2c5ff .elementor-icon-list-icon i {
+    color: #FF9000 !important;
+    font-size: 14px !important;
+    transition: color 0.3s ease !important;
+}
+
+.elementor-101 .elementor-element.elementor-element-3ca2c5ff .elementor-icon-list-text {
+    color: #F6F6F6 !important;
+    font-family: 'Noto Sans', sans-serif !important;
+    font-size: 13.5px !important;
+    font-weight: 500 !important;
+    line-height: 1.4 !important;
+    letter-spacing: 0.2px !important;
+}
+
+/* Top Bar Right Column: Social Icons (5b27244e / 79cfb027) */
+.elementor-101 .elementor-element.elementor-element-5b27244e {
+    width: 40% !important;
+    display: flex !important;
+    justify-content: flex-end !important;
+    align-items: center !important;
+}
+
+.elementor-101 .elementor-element.elementor-element-79cfb027 {
+    width: 100% !important;
+    display: flex !important;
+    justify-content: flex-end !important;
+}
+
+.elementor-101 .elementor-element.elementor-element-79cfb027 .elementor-social-icons-wrapper {
+    display: flex !important;
+    justify-content: flex-end !important;
+    align-items: center !important;
+    gap: 16px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.elementor-101 .elementor-element.elementor-element-79cfb027 .elementor-social-icon {
+    background-color: transparent !important;
+    width: 20px !important;
+    height: 20px !important;
+    font-size: 15px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    cursor: pointer !important;
+    transition: all 0.3s ease !important;
+    padding: 0 !important;
+    border-radius: 50% !important;
+}
+
+.elementor-101 .elementor-element.elementor-element-79cfb027 .elementor-social-icon svg {
+    width: 15px !important;
+    height: 15px !important;
+    max-width: 15px !important;
+    max-height: 15px !important;
+    fill: #F6F6F6 !important;
+    transition: fill 0.3s ease, transform 0.3s ease !important;
+}
+
+.elementor-101 .elementor-element.elementor-element-79cfb027 .elementor-social-icon i {
+    color: #F6F6F6 !important;
+    font-size: 15px !important;
+    transition: color 0.3s ease, transform 0.3s ease !important;
+}
+
+.elementor-101 .elementor-element.elementor-element-79cfb027 .elementor-social-icon:hover svg {
+    fill: #FF9000 !important;
+    transform: scale(1.18) !important;
+}
+
+.elementor-101 .elementor-element.elementor-element-79cfb027 .elementor-social-icon:hover i {
+    color: #FF9000 !important;
+    transform: scale(1.18) !important;
+}
+
+/* --- Main Navigation Bar (ID 41f4537c) --- */
+.elementor-101 .elementor-element.elementor-element-41f4537c {
+    padding: 22px 0px !important;
+    position: relative !important;
+}
+
+.elementor-101 .elementor-element.elementor-element-41f4537c > .elementor-container {
+    max-width: 1190px !important;
+    margin: 0 auto !important;
+    padding: 0 20px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    box-sizing: border-box !important;
+}
+
+/* Main Nav Left: Menu Toggle & Navigation (22cd091f / 5fd98233) */
+.elementor-101 .elementor-element.elementor-element-22cd091f {
+    width: 22% !important;
+    display: flex !important;
+    align-items: center !important;
+}
+
+.elementor-101 .jkit-hamburger-menu {
+    background: transparent !important;
+    border: none !important;
+    color: #F6F6F6 !important;
+    font-size: 24px !important;
+    cursor: pointer !important;
+    padding: 0 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    transition: color 0.3s ease !important;
+}
+
+.elementor-101 .jkit-hamburger-menu:hover {
+    color: #FF9000 !important;
+}
+
+.elementor-101 .jkit-hamburger-menu i {
+    font-size: 24px !important;
+    color: inherit !important;
+}
+
+.elementor-101 .jkit-hamburger-menu svg {
+    width: 24px !important;
+    fill: currentColor !important;
+}
+
+/* Main Nav Center: Logo (77fca916 / cd11638) */
+.elementor-101 .elementor-element.elementor-element-77fca916 {
+    width: 56% !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+}
+
+.elementor-101 .elementor-element.elementor-element-cd11638 {
+    text-align: center !important;
+    display: flex !important;
+    justify-content: center !important;
+    width: 100% !important;
+}
+
+.elementor-101 .elementor-element.elementor-element-cd11638 a {
+    display: inline-block !important;
+}
+
+.elementor-101 .elementor-element.elementor-element-cd11638 img {
+    max-width: 220px !important;
+    width: 100% !important;
+    height: auto !important;
+    object-fit: contain !important;
+    display: block !important;
+    margin: 0 auto !important;
+}
+
+/* Main Nav Right: Contact Info & Multi-Language Switch (1cb887b3 / 5a3040f1) */
+.elementor-101 .elementor-element.elementor-element-1cb887b3 {
+    width: 22% !important;
+    display: flex !important;
+    justify-content: flex-end !important;
+    align-items: center !important;
+}
+
+.elementor-101 .elementor-element.elementor-element-5a3040f1 {
+    width: 100% !important;
+}
+
+.elementor-101 .elementor-element.elementor-element-5a3040f1 ul.elementor-icon-list-items {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-end !important;
+    gap: 3px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.elementor-101 .elementor-element.elementor-element-5a3040f1 .elementor-icon-list-item > a {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 8px !important;
+    text-decoration: none !important;
+}
+
+.elementor-101 .elementor-element.elementor-element-5a3040f1 .elementor-icon-list-icon {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 14px !important;
+    width: 14px !important;
+    height: 14px !important;
+}
+
+.elementor-101 .elementor-element.elementor-element-5a3040f1 .elementor-icon-list-icon i {
+    color: #FF9000 !important;
+    font-size: 14px !important;
+    transition: color 0.3s ease !important;
+}
+
+.elementor-101 .elementor-element.elementor-element-5a3040f1 .elementor-icon-list-icon svg {
+    fill: #FF9000 !important;
+    width: 14px !important;
+    height: 14px !important;
+}
+
+.elementor-101 .elementor-element.elementor-element-5a3040f1 .elementor-icon-list-text {
+    color: #F6F6F6 !important;
+    font-family: 'Noto Sans', sans-serif !important;
+    font-size: 13.5px !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.2px !important;
+    transition: color 0.3s ease !important;
+}
+
+.elementor-101 .elementor-element.elementor-element-5a3040f1 .elementor-icon-list-item:hover .elementor-icon-list-text {
+    color: #FF9000 !important;
+}
+
+/* Multi-Language Switcher (Top-Right under Operational Hours - Solid Orange & White) */
+.lang-switch-header-item {
+    margin-top: 8px !important;
+    display: flex !important;
+    justify-content: flex-end !important;
+}
+
+.lang-switch-box {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 7px !important;
+    background: #ff9000 !important;
+    padding: 3px 10px !important;
+    border-radius: 20px !important;
+    border: 1px solid #ff9000 !important;
+    box-shadow: 0 4px 14px rgba(255, 144, 0, 0.35) !important;
+    transition: all 0.3s ease !important;
+}
+
+.lang-switch-box:hover {
+    background: #e68200 !important;
+    border-color: #e68200 !important;
+    box-shadow: 0 6px 18px rgba(255, 144, 0, 0.45) !important;
+    transform: translateY(-1px) !important;
+}
+
+.lang-switch-icon {
+    color: #ffffff !important;
+    font-size: 11px !important;
+    display: flex !important;
+    align-items: center !important;
+}
+
+.lang-pill-group {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 3px !important;
+}
+
+.lang-btn-opt {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 4px !important;
+    font-family: 'Noto Sans', sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    color: rgba(255, 255, 255, 0.85) !important;
+    text-decoration: none !important;
+    padding: 2px 7px !important;
+    border-radius: 12px !important;
+    transition: all 0.25s ease !important;
+    line-height: 1.2 !important;
+}
+
+.lang-btn-opt:hover {
+    color: #ffffff !important;
+    background: rgba(0, 0, 0, 0.15) !important;
+}
+
+.lang-btn-opt.active {
+    color: #ffffff !important;
+    background: rgba(0, 0, 0, 0.28) !important;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.25) !important;
+    font-weight: 800 !important;
+}
+
+.lang-flag {
+    font-size: 12px !important;
+    line-height: 1 !important;
+}
+
+.lang-sep {
+    color: rgba(255, 255, 255, 0.45) !important;
+    font-size: 10px !important;
+    user-select: none !important;
+}
+
+/* ==========================================================================
+   3. FOOTER (ELEMENTOR-116) STANDARDIZATION
+   ========================================================================== */
+.elementor-116 {
+    position: relative !important;
+    z-index: 10 !important;
+    width: 100% !important;
+}
+
+/* --- Subscribe Top Bar (5c9afdac) --- */
+.elementor-116 .elementor-element.elementor-element-5c9afdac {
+    background-color: #F6F6F6 !important;
+    padding: 45px 0px !important;
+    position: relative !important;
+}
+
+.elementor-116 .elementor-element.elementor-element-5c9afdac > .elementor-container {
+    max-width: 1190px !important;
+    margin: 0 auto !important;
+    padding: 0 20px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    box-sizing: border-box !important;
+}
+
+.elementor-116 .elementor-element.elementor-element-2462595d {
+    width: 50% !important;
+}
+
+.elementor-116 .elementor-element.elementor-element-2dc5a144 .heading-title {
+    font-family: 'Oswald', sans-serif !important;
+    font-size: 24px !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    color: #323539 !important;
+    line-height: 1.3 !important;
+    letter-spacing: 0.5px !important;
+    margin: 0 0 6px 0 !important;
+}
+
+.elementor-116 .elementor-element.elementor-element-2dc5a144 .heading-section-description p {
+    color: #7A7A7A !important;
+    font-family: 'Noto Sans', sans-serif !important;
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+    margin: 0 !important;
+    max-width: 88% !important;
+}
+
+.elementor-116 .elementor-element.elementor-element-273a2776 {
+    width: 50% !important;
+    display: flex !important;
+    justify-content: flex-end !important;
+}
+
+.elementor-116 .elementor-element.elementor-element-6c27f6ee {
+    width: 100% !important;
+}
+
+.elementor-116 .jkit-mailchimp-form .jkit-form-wrapper {
+    display: flex !important;
+    width: 100% !important;
+    max-width: 480px !important;
+    margin-left: auto !important;
+}
+
+.elementor-116 .jkit-mailchimp-form .jkit-input-wrapper {
+    flex: 1 !important;
+}
+
+.elementor-116 .jkit-mailchimp-form .jkit-input {
+    width: 100% !important;
+    height: 48px !important;
+    padding: 0 18px !important;
+    border: 2px solid #A1A1A1 !important;
+    border-right: none !important;
+    background: #ffffff !important;
+    color: #323539 !important;
+    font-family: 'Noto Sans', sans-serif !important;
+    font-size: 14px !important;
+    border-radius: 0 !important;
+    outline: none !important;
+    box-sizing: border-box !important;
+}
+
+.elementor-116 .jkit-mailchimp-form .jkit-mailchimp-btn {
+    height: 48px !important;
+    background: #FF9000 !important;
+    color: #ffffff !important;
+    border: 2px solid #FF9000 !important;
+    padding: 0 28px !important;
+    font-family: 'Noto Sans', sans-serif !important;
+    font-size: 13.5px !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    cursor: pointer !important;
+    border-radius: 0 !important;
+    transition: all 0.3s ease !important;
+    white-space: nowrap !important;
+    box-sizing: border-box !important;
+}
+
+.elementor-116 .jkit-mailchimp-form .jkit-mailchimp-btn:hover {
+    background: #e68200 !important;
+    border-color: #e68200 !important;
+}
+
+/* --- Main Dark Footer (7968eee5) --- */
+.elementor-116 .elementor-element.elementor-element-7968eee5 {
+    background-color: #111417 !important;
+    background-image: url("/assets/images/futuristic-building-architecture-monochrome-e1652170753933.jpg") !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+    position: relative !important;
+    padding: 90px 0px 0px 0px !important;
+}
+
+.elementor-116 .elementor-element.elementor-element-7968eee5 > .elementor-background-overlay {
+    background-color: rgba(17, 20, 23, 0.90) !important;
+    opacity: 1 !important;
+    position: absolute !important;
+    inset: 0 !important;
+    z-index: 1 !important;
+}
+
+.elementor-116 .elementor-element.elementor-element-7968eee5 > .elementor-container {
+    max-width: 1190px !important;
+    margin: 0 auto !important;
+    padding: 0 20px !important;
+    position: relative !important;
+    z-index: 2 !important;
+    box-sizing: border-box !important;
+}
+
+/* Inner 3-Column Section (669464e8) */
+.elementor-116 .elementor-element.elementor-element-669464e8 > .elementor-container {
+    max-width: 1190px !important;
+    margin: 0 auto !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: flex-start !important;
+}
+
+.elementor-116 .elementor-element.elementor-element-669464e8 {
+    margin-top: 0px !important;
+    margin-bottom: 70px !important;
+}
+
+/* Footer Column 1: Quick Links (4aed3787 / 703223eb) */
+.elementor-116 .elementor-element.elementor-element-4aed3787 {
+    width: 22% !important;
+}
+
+.elementor-116 .elementor-element.elementor-element-475a287e .elementor-heading-title {
+    font-family: 'Oswald', sans-serif !important;
+    font-size: 20px !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    color: #F6F6F6 !important;
+    letter-spacing: 0.5px !important;
+    margin: 0 0 20px 0 !important;
+}
+
+.elementor-116 .elementor-element.elementor-element-703223eb ul.elementor-icon-list-items {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 12px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.elementor-116 .elementor-element.elementor-element-703223eb .elementor-icon-list-item a {
+    color: #A1A1A1 !important;
+    font-family: 'Noto Sans', sans-serif !important;
+    font-size: 13.5px !important;
+    font-weight: 500 !important;
+    text-decoration: none !important;
+    transition: color 0.25s ease !important;
+    letter-spacing: 0.3px !important;
+}
+
+.elementor-116 .elementor-element.elementor-element-703223eb .elementor-icon-list-item a:hover {
+    color: #FF9000 !important;
+}
+
+/* Footer Column 2: Center Brand & Contact (c427dff) */
+.elementor-116 .elementor-element.elementor-element-c427dff {
+    width: 56% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+}
+
+.elementor-116 .elementor-element.elementor-element-62a4b66d {
+    text-align: center !important;
+    margin-bottom: 18px !important;
+}
+
+.elementor-116 .elementor-element.elementor-element-62a4b66d img {
+    max-width: 200px !important;
+    width: 100% !important;
+    height: auto !important;
+    object-fit: contain !important;
+    display: block !important;
+    margin: 0 auto !important;
+}
+
+.elementor-116 .elementor-element.elementor-element-54f9abd7 {
+    text-align: center !important;
+    color: #A1A1A1 !important;
+    font-family: 'Noto Sans', sans-serif !important;
+    font-size: 14px !important;
+    margin: 0 0 22px 0 !important;
+}
+
+.elementor-116 .elementor-element.elementor-element-6c83245a {
+    width: 100% !important;
+}
+
+.elementor-116 .elementor-element.elementor-element-6c83245a ul.elementor-icon-list-items {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 12px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.elementor-116 .elementor-element.elementor-element-6c83245a .elementor-icon-list-item {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 10px !important;
+    text-align: center !important;
+}
+
+.elementor-116 .elementor-element.elementor-element-6c83245a .elementor-icon-list-icon {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 16px !important;
+    height: 16px !important;
+    flex-shrink: 0 !important;
+}
+
+.elementor-116 .elementor-element.elementor-element-6c83245a .elementor-icon-list-icon svg {
+    width: 14px !important;
+    height: 14px !important;
+    max-width: 14px !important;
+    max-height: 14px !important;
+    fill: #FF9000 !important;
+    flex-shrink: 0 !important;
+}
+
+.elementor-116 .elementor-element.elementor-element-6c83245a .elementor-icon-list-icon i {
+    color: #FF9000 !important;
+    font-size: 14px !important;
+}
+
+.elementor-116 .elementor-element.elementor-element-6c83245a .elementor-icon-list-text {
+    color: #F6F6F6 !important;
+    font-family: 'Noto Sans', sans-serif !important;
+    font-size: 13.5px !important;
+    line-height: 1.4 !important;
+}
+
+/* Footer Column 3: Other Pages (5e4041cd / 26f1704c) */
+.elementor-116 .elementor-element.elementor-element-5e4041cd {
+    width: 22% !important;
+    text-align: right !important;
+}
+
+.elementor-116 .elementor-element.elementor-element-1cd137f8 .elementor-heading-title {
+    font-family: 'Oswald', sans-serif !important;
+    font-size: 20px !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    color: #F6F6F6 !important;
+    letter-spacing: 0.5px !important;
+    text-align: right !important;
+    margin: 0 0 20px 0 !important;
+}
+
+.elementor-116 .elementor-element.elementor-element-26f1704c ul.elementor-icon-list-items {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-end !important;
+    gap: 12px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.elementor-116 .elementor-element.elementor-element-26f1704c .elementor-icon-list-item a {
+    color: #A1A1A1 !important;
+    font-family: 'Noto Sans', sans-serif !important;
+    font-size: 13.5px !important;
+    font-weight: 500 !important;
+    text-decoration: none !important;
+    transition: color 0.25s ease !important;
+    letter-spacing: 0.3px !important;
+}
+
+.elementor-116 .elementor-element.elementor-element-26f1704c .elementor-icon-list-item a:hover {
+    color: #FF9000 !important;
+}
+
+/* Copyright Bottom Bar (62484d35) */
+.elementor-116 .elementor-element.elementor-element-62484d35 {
+    border-style: solid !important;
+    border-width: 1px 0px 0px 0px !important;
+    border-color: rgba(255, 255, 255, 0.12) !important;
+    padding: 24px 0px !important;
+}
+
+.elementor-116 .elementor-element.elementor-element-1ea506f2 p {
+    text-align: center !important;
+    font-family: 'Noto Sans', sans-serif !important;
+    font-size: 12.5px !important;
+    color: #A1A1A1 !important;
+    margin: 0 !important;
+}
+
+/* ==========================================================================
+   4. SUBPAGES HERO / PAGE HEADER CONSISTENCY
+   ========================================================================== */
+/* Fix top padding on subpage hero sections so header doesn't overlap text */
+.elementor-158 .elementor-element.elementor-element-7f1cc5be,
+.elementor-127 .elementor-element.elementor-element-3a4078e2,
+.elementor-257 .elementor-element.elementor-element-2f686fcd,
+.elementor-306 .elementor-element.elementor-element-4009766b {
+    padding: 300px 0px 100px 0px !important;
+    min-height: 480px !important;
+    display: flex !important;
+    align-items: center !important;
+    position: relative !important;
+}
+
+/* Single Post Hero Banner */
+.single-post-hero {
+    min-height: 420px !important;
+    padding: 270px 0 80px 0 !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    position: relative !important;
+}
+
+.single-post-hero .hero-overlay {
+    position: absolute !important;
+    inset: 0 !important;
+    background: linear-gradient(180deg, rgba(17, 20, 23, 0.75) 0%, rgba(17, 20, 23, 0.90) 100%) !important;
+    z-index: 1 !important;
+}
+
+.single-post-hero .container {
+    position: relative !important;
+    z-index: 2 !important;
+}
+
+/* Subpage Page Title Styling */
+.elementor-158 .elementor-element-e4c932c .heading-title,
+.elementor-127 .elementor-element-61026520 .heading-title,
+.elementor-257 .elementor-element-10d0269c .heading-title,
+.elementor-306 .elementor-element-60a5234 .heading-title {
+    font-family: 'Oswald', sans-serif !important;
+    font-size: 46px !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+    color: #F6F6F6 !important;
+    margin-bottom: 12px !important;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5) !important;
+}
+
+/* Subpage Breadcrumb Styling */
+.elementor-158 .elementor-element-345fe0e5 .elementor-icon-list-text,
+.elementor-127 .elementor-element-5574c03e .elementor-icon-list-text,
+.elementor-257 .elementor-element-1a7eacec .elementor-icon-list-text,
+.elementor-306 .elementor-element-5d2a8e8c .elementor-icon-list-text {
+    color: #F6F6F6 !important;
+    font-family: 'Noto Sans', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+}
+
+/* ==========================================================================
+   5. RESPONSIVE BREAKPOINTS (TABLET & MOBILE)
+   ========================================================================== */
+@media (max-width: 1024px) {
+    .elementor-101 .elementor-element.elementor-element-1f2472af {
+        margin-bottom: -165px !important;
+    }
+    .elementor-101 .elementor-element.elementor-element-22cd091f {
+        width: 30% !important;
+    }
+    .elementor-101 .elementor-element.elementor-element-77fca916 {
+        width: 40% !important;
+    }
+    .elementor-101 .elementor-element.elementor-element-1cb887b3 {
+        width: 30% !important;
+    }
+    .elementor-101 .elementor-element.elementor-element-cd11638 img {
+        max-width: 180px !important;
+    }
+    .elementor-116 .elementor-element.elementor-element-5c9afdac > .elementor-container {
+        flex-direction: column !important;
+        gap: 25px !important;
+        text-align: center !important;
+    }
+    .elementor-116 .elementor-element.elementor-element-2462595d,
+    .elementor-116 .elementor-element.elementor-element-273a2776 {
+        width: 100% !important;
+        justify-content: center !important;
+    }
+    .elementor-116 .elementor-element.elementor-element-2dc5a144 .heading-section-description p {
+        max-width: 100% !important;
+    }
+    .elementor-116 .jkit-mailchimp-form .jkit-form-wrapper {
+        margin: 0 auto !important;
+    }
+    .elementor-116 .elementor-element.elementor-element-669464e8 > .elementor-container {
+        flex-direction: column !important;
+        gap: 40px !important;
+        align-items: center !important;
+    }
+    .elementor-116 .elementor-element.elementor-element-4aed3787,
+    .elementor-116 .elementor-element.elementor-element-c427dff,
+    .elementor-116 .elementor-element.elementor-element-5e4041cd {
+        width: 100% !important;
+        text-align: center !important;
+    }
+    .elementor-116 .elementor-element.elementor-element-1cd137f8 .elementor-heading-title,
+    .elementor-116 .elementor-element.elementor-element-26f1704c ul.elementor-icon-list-items {
+        text-align: center !important;
+        align-items: center !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .elementor-101 .elementor-element.elementor-element-1f2472af {
+        margin-bottom: -120px !important;
+    }
+    .elementor-101 .elementor-element.elementor-element-22cd091f {
+        width: 50% !important;
+    }
+    .elementor-101 .elementor-element.elementor-element-77fca916 {
+        width: 50% !important;
+        justify-content: flex-end !important;
+    }
+    .elementor-101 .elementor-element.elementor-element-cd11638 {
+        text-align: right !important;
+    }
+    .elementor-101 .elementor-element.elementor-element-cd11638 img {
+        max-width: 150px !important;
+        margin-right: 0 !important;
+    }
+    .elementor-116 .elementor-element.elementor-element-7968eee5 {
+        padding: 60px 0px 0px 0px !important;
+    }
+    .elementor-116 .elementor-element.elementor-element-669464e8 {
+        margin-bottom: 40px !important;
+    }
+}
