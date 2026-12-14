@@ -1,2 +1,4 @@
 *
 !.gitignore
+!crew_branding/
+!crew_branding/*

@@ -15,8 +15,6 @@
 /composer.phar
 /database/database.sqlite
 /deploy_cpanel
-/.htaccess
-/public/.htaccess
 /node_modules
 # Keep /public/build tracked so cPanel gets compiled CSS/JS without needing npm run build
 /public/hot
